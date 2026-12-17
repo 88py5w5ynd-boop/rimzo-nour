@@ -1,0 +1,489 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>عيادة نور — أسنان في محطة الرمل، الإسكندرية</title>
+<meta name="description" content="عيادة أسنان في محطة الرمل بالإسكندرية. فحص وتنظيف، حشو وعلاج جذور، تركيبات، تقويم، تبييض وزراعة. الأسعار والمواعيد، وحجز معاد على واتساب.">
+<meta name="theme-color" content="#0f3a37">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230f3a37'/%3E%3Cpath d='M11 8c2 0 3 1 5 1s3-1 5-1c2.4 0 3.6 2 3.6 4.6 0 3.2-1.3 5-2.2 8.2-.5 1.9-.8 3.2-1.9 3.2-1 0-1.2-1.4-1.6-3.2-.3-1.4-.8-2.4-2.9-2.4s-2.6 1-2.9 2.4c-.4 1.8-.6 3.2-1.6 3.2-1.1 0-1.4-1.3-1.9-3.2C8.7 17.6 7.4 15.8 7.4 12.6 7.4 10 8.6 8 11 8Z' fill='%23f4efe6'/%3E%3C/svg%3E">
+<style>
+@font-face{font-family:'PlexAr';src:url('fonts/IBMPlex-arabic-400.woff2') format('woff2');font-weight:400;font-display:swap;unicode-range:U+0600-06FF,U+0750-077F,U+08A0-08FF,U+FB50-FDFF,U+FE70-FEFF}
+@font-face{font-family:'PlexAr';src:url('fonts/IBMPlex-latin-400.woff2') format('woff2');font-weight:400;font-display:swap;unicode-range:U+0000-00FF,U+0100-024F,U+2000-206F,U+20A0-20CF}
+@font-face{font-family:'PlexAr';src:url('fonts/IBMPlex-arabic-600.woff2') format('woff2');font-weight:600;font-display:swap;unicode-range:U+0600-06FF,U+0750-077F,U+08A0-08FF,U+FB50-FDFF,U+FE70-FEFF}
+@font-face{font-family:'PlexAr';src:url('fonts/IBMPlex-latin-600.woff2') format('woff2');font-weight:600;font-display:swap;unicode-range:U+0000-00FF,U+0100-024F,U+2000-206F,U+20A0-20CF}
+@font-face{font-family:'PlexAr';src:url('fonts/IBMPlex-arabic-700.woff2') format('woff2');font-weight:700;font-display:swap;unicode-range:U+0600-06FF,U+0750-077F,U+08A0-08FF,U+FB50-FDFF,U+FE70-FEFF}
+@font-face{font-family:'PlexAr';src:url('fonts/IBMPlex-latin-700.woff2') format('woff2');font-weight:700;font-display:swap;unicode-range:U+0000-00FF,U+0100-024F,U+2000-206F,U+20A0-20CF}
+
+:root{
+  --ink:#0f3a37;
+  --ink-2:#1d4f4a;
+  --teal:#2f8f7e;
+  --bg:#f8f5ef;
+  --card:#fffdf9;
+  --line:#e4ddd1;
+  --muted:#6c7a76;
+  --sand:#efe7da;
+  --r:20px;
+  --shadow:0 1px 2px rgba(15,58,55,.05), 0 12px 32px -18px rgba(15,58,55,.35);
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+section[id],#top{scroll-margin-top:76px}
+body{
+  margin:0;background:var(--bg);color:var(--ink);
+  font-family:'PlexAr',system-ui,-apple-system,'Segoe UI',sans-serif;
+  font-size:16.5px;line-height:1.8;
+  -webkit-font-smoothing:antialiased;
+}
+h1,h2,h3{margin:0;line-height:1.35;letter-spacing:-.2px}
+p{margin:0}
+a{color:inherit}
+img{max-width:100%;display:block}
+.wrap{max-width:700px;margin:0 auto;padding:0 20px}
+.ph{display:inline-block;direction:ltr;unicode-bidi:isolate}
+.eyebrow{font-size:.8rem;font-weight:600;letter-spacing:.14em;color:var(--teal);margin-bottom:10px}
+h2{font-size:1.65rem;font-weight:700}
+.lead{color:var(--muted);margin-top:10px}
+
+/* header */
+.bar{position:sticky;top:0;z-index:30;background:rgba(248,245,239,.88);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.bar-in{display:flex;align-items:center;gap:14px;height:64px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;margin-inline-end:auto}
+.mark{width:38px;height:38px;border-radius:12px;background:var(--ink);color:#f8f5ef;display:grid;place-items:center;font-weight:700;font-size:1.1rem}
+.brand b{display:block;font-size:1.05rem;line-height:1.2}
+.brand span{display:block;font-size:.72rem;color:var(--muted);line-height:1.3}
+.bar nav{display:none;gap:22px;font-size:.95rem}
+.bar nav a{text-decoration:none;color:var(--ink-2)}
+.bar nav a:hover{color:var(--teal)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:13px 20px;border-radius:14px;font-family:inherit;font-size:1rem;font-weight:600;text-decoration:none;border:1px solid transparent;cursor:pointer;transition:transform .15s ease, background .15s ease}
+.btn:active{transform:scale(.985)}
+.btn-primary{background:var(--ink);color:#f8f5ef}
+.btn-primary:hover{background:var(--ink-2)}
+.btn-line{background:transparent;color:var(--ink);border-color:#cfc7b9}
+.btn-line:hover{background:#f1ece2}
+.btn-sm{padding:10px 16px;font-size:.9rem;border-radius:12px}
+
+/* hero */
+.hero{padding:34px 0 8px}
+.hero h1{font-size:2rem;font-weight:700}
+.hero .sub{margin-top:14px;color:#41514d;font-size:1.02rem}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.chip{display:inline-flex;align-items:center;gap:7px;font-size:.83rem;padding:7px 12px;border-radius:999px;background:var(--sand);color:#4a5854}
+.chip.open{background:#e3f2ea;color:#1c6b52}
+.chip.closed{background:#f6e7e2;color:#8c4436}
+.dot{width:7px;height:7px;border-radius:50%;background:currentColor}
+.hero-cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.hero-figure{margin-top:26px;border-radius:var(--r);overflow:hidden;box-shadow:var(--shadow);position:relative;background:#ddd}
+.hero-figure img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover}
+.hero-figure figcaption{position:absolute;inset-inline:12px;bottom:12px;background:rgba(15,58,55,.82);color:#f4efe6;font-size:.8rem;padding:8px 12px;border-radius:10px;backdrop-filter:blur(4px)}
+
+/* facts strip */
+.facts{display:grid;grid-template-columns:1fr 1fr 1fr;gap:1px;background:var(--line);border:1px solid var(--line);border-radius:16px;overflow:hidden;margin:26px 0 0}
+.facts div{background:var(--card);padding:14px 10px;text-align:center}
+.facts b{display:block;font-size:1.15rem}
+.facts span{font-size:.76rem;color:var(--muted)}
+
+/* sections */
+section{padding:52px 0}
+section.tight{padding-top:34px}
+.section-head{max-width:560px}
+.services{display:grid;gap:14px;margin-top:24px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:20px;box-shadow:var(--shadow)}
+.svc{display:grid;gap:6px}
+.svc-top{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+.svc h3{font-size:1.15rem;font-weight:700}
+.svc .price{margin-inline-start:auto;font-weight:700;color:var(--ink);white-space:nowrap}
+.svc .price small{font-weight:600;font-size:.78rem;color:var(--muted)}
+.svc p{color:#4b5a56;font-size:.95rem}
+.svc .meta{display:flex;gap:14px;font-size:.8rem;color:var(--muted);margin-top:4px}
+.svc button{margin-top:12px;justify-self:start}
+.note{font-size:.82rem;color:var(--muted);margin-top:14px}
+
+/* doctor */
+.doctor{display:grid;gap:18px}
+.doc-card{display:flex;gap:16px;align-items:flex-start}
+.mono{flex:0 0 64px;width:64px;height:64px;border-radius:18px;background:var(--ink);color:#f4efe6;display:grid;place-items:center;font-size:1.35rem;font-weight:700}
+.doc-card h3{font-size:1.2rem}
+.doc-card .role{font-size:.9rem;color:var(--teal);font-weight:600}
+.doc-list{display:grid;gap:10px;margin:0;padding:0;list-style:none}
+.doc-list li{position:relative;padding-inline-start:22px;color:#41514d;font-size:.96rem}
+.doc-list li::before{content:"";position:absolute;inset-inline-start:0;top:11px;width:8px;height:8px;border-radius:50%;background:var(--teal);opacity:.55}
+
+/* hours + address */
+.two{display:grid;gap:14px;margin-top:24px}
+.hours{width:100%;border-collapse:collapse;font-size:.96rem}
+.hours th,.hours td{text-align:start;padding:11px 0;border-bottom:1px solid var(--line)}
+.hours tr:last-child th,.hours tr:last-child td{border-bottom:0}
+.hours th{font-weight:600;color:#41514d}
+.hours td{text-align:end;color:var(--muted);white-space:nowrap}
+.addr{font-size:.98rem;color:#41514d}
+.addr b{display:block;margin-bottom:6px;color:var(--ink)}
+.link-row{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+
+/* form */
+.book{background:var(--ink);color:#f4efe6;border-radius:26px;padding:26px 20px 22px;margin-top:6px}
+.book h2{color:#fff}
+.book .lead{color:#b9cec9}
+form{display:grid;gap:14px;margin-top:20px}
+.field{display:grid;gap:7px}
+.field label{font-size:.85rem;color:#c6d8d3}
+.field input,.field select,.field textarea{
+  width:100%;padding:13px 14px;border-radius:13px;border:1px solid rgba(255,255,255,.18);
+  background:rgba(255,255,255,.07);color:#fff;font-family:inherit;font-size:1rem;
+}
+.field textarea{min-height:82px;resize:vertical}
+.field input::placeholder,.field textarea::placeholder{color:#8fa9a3}
+.field input:focus,.field select:focus,.field textarea:focus{outline:2px solid #7fc3b1;outline-offset:1px}
+.field select option{color:#111;background:#fff}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.send{width:100%;margin-top:4px;background:#25d366;color:#08240f;font-weight:700;font-size:1.05rem;padding:16px;border-radius:14px;border:0;font-family:inherit;cursor:pointer}
+.send:active{transform:scale(.99)}
+.fine{font-size:.8rem;color:#a9c1bc;margin-top:2px}
+.err{color:#ffb4a4;font-size:.85rem;min-height:0}
+.after{display:none;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);border-radius:14px;padding:14px;font-size:.92rem}
+.after.on{display:block}
+
+/* faq */
+.faq{display:grid;gap:10px;margin-top:22px}
+details{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:0 18px}
+summary{cursor:pointer;padding:16px 0;font-weight:600;list-style:none;display:flex;gap:12px;align-items:center}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";margin-inline-start:auto;color:var(--teal);font-size:1.3rem;line-height:1}
+details[open] summary::after{content:"–"}
+details p{padding:0 0 18px;color:#4b5a56;font-size:.95rem}
+
+/* footer */
+footer{border-top:1px solid var(--line);padding:30px 0 40px;font-size:.85rem;color:var(--muted)}
+footer .brandline{display:flex;align-items:center;gap:10px;margin-bottom:12px;color:var(--ink);font-weight:600}
+footer a{color:var(--ink-2)}
+.demo{background:#f1ece2;border:1px dashed #d6cbb8;border-radius:12px;padding:12px 14px;margin-top:16px;color:#6b5f4d;font-size:.82rem;line-height:1.7}
+
+@media(min-width:640px){
+  .hero h1{font-size:2.5rem}
+  h2{font-size:1.9rem}
+  .bar nav{display:flex}
+  .two{grid-template-columns:1fr 1fr}
+  .services{grid-template-columns:1fr 1fr}
+  .book{padding:34px 30px 28px}
+  .row2{grid-template-columns:1fr 1fr}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style>
+</head>
+<body>
+
+<header class="bar">
+  <div class="wrap bar-in">
+    <a class="brand" href="#top">
+      <span class="mark">ن</span>
+      <span>
+        <b>عيادة نور</b>
+        <span>أسنان · محطة الرمل</span>
+      </span>
+    </a>
+    <nav>
+      <a href="#services">الخدمات</a>
+      <a href="#doctor">الدكتور</a>
+      <a href="#visit">المواعيد</a>
+    </nav>
+    <a class="btn btn-primary btn-sm" href="#book">احجز معاد</a>
+  </div>
+</header>
+
+<main id="top">
+
+  <div class="wrap hero">
+    <h1>دكتور أسنان في محطة الرمل، وتعرف الخطة والسعر قبل ما نبدأ.</h1>
+    <p class="sub">عيادة أسنان في محطة الرمل. فحص وتنظيف، حشو وعلاج جذور، تركيبات، تقويم، تبييض وزراعة. بنشرح حالتك بالصور، وبنكتب الخطة والسعر قبل أي شغل.</p>
+
+    <div class="chips">
+      <span class="chip" id="statusChip"><i class="dot"></i><span>مواعيد العمل</span></span>
+      <span class="chip">السبت – الخميس: ١٠ ص – ٩ م</span>
+      <span class="chip">الجمعة: ٢ م – ٨ م</span>
+    </div>
+
+    <div class="hero-cta">
+      <a class="btn btn-primary" href="#book">احجز معاد</a>
+      <a class="btn btn-line" href="tel:+201002748361">اتصل: <span class="ph" dir="ltr">0100 274 8361</span></a>
+    </div>
+
+    <figure class="hero-figure">
+      <img src="img/room.webp" width="900" height="750" alt="غرفة العلاج في عيادة نور: كرسي الأسنان والأجهزة" fetchpriority="high">
+      <figcaption>غرفة العلاج في العيادة — محطة الرمل</figcaption>
+    </figure>
+
+    <div class="facts">
+      <div><b>٦ خدمات</b><span>تحت سقف واحد</span></div>
+      <div><b>١٤ سنة</b><span>خبرة الدكتور</span></div>
+      <div><b>٧ أيام</b><span>بنفتح كل يوم</span></div>
+    </div>
+  </div>
+
+  <section id="services">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">الخدمات</div>
+        <h2>كل خدمة، وسعرها بيبدأ من كام.</h2>
+        <p class="lead">الأسعار اللي تحت هي بداية السعر. الرقم النهائي بيتحدد بعد الفحص والأشعة، وبنكتبه لك قبل ما نبدأ أي شغل.</p>
+      </div>
+
+      <div class="services">
+        <article class="card svc">
+          <div class="svc-top"><h3>فحص وتنظيف</h3><span class="price">من ٣٥٠ ج <small>/ الزيارة</small></span></div>
+          <p>أشعة وفحص للأسنان واللثة، وتنظيف الجير. بتطلع من الزيارة بخطة مكتوبة بالسعر.</p>
+          <div class="meta"><span>٤٥ دقيقة</span><span>يفضّل كل ٦ شهور</span></div>
+          <button class="btn btn-line btn-sm" data-svc="فحص وتنظيف">احجز الخدمة دي</button>
+        </article>
+
+        <article class="card svc">
+          <div class="svc-top"><h3>حشو وعلاج جذور</h3><span class="price">من ٦٥٠ ج <small>/ السن</small></span></div>
+          <p>بننقذ السن بدل ما نخلعه. الحشو بيقفل التسوس، وعلاج الجذور بينضّف العصب لما التسوس يوصل له.</p>
+          <div class="meta"><span>٤٥ – ٩٠ دقيقة</span><span>الجذور من ٢٢٠٠ ج</span></div>
+          <button class="btn btn-line btn-sm" data-svc="حشو أو علاج جذور">احجز الخدمة دي</button>
+        </article>
+
+        <article class="card svc">
+          <div class="svc-top"><h3>تركيبات: تاج وجسر</h3><span class="price">من ٣٨٠٠ ج <small>/ التركيبة</small></span></div>
+          <p>التاج بيغطي سن متأكل. الجسر بيعوّض ضرس مفقود بالاعتماد على الأسنان اللي جنبه. بتتعمل في المعمل وبتتركب في زيارة واحدة.</p>
+          <div class="meta"><span>بتخلص في ٣ أيام</span><span>ضمان ٥ سنين</span></div>
+          <button class="btn btn-line btn-sm" data-svc="تركيبات">احجز الخدمة دي</button>
+        </article>
+
+        <article class="card svc">
+          <div class="svc-top"><h3>تقويم</h3><span class="price">من ١٨٬٠٠٠ ج <small>/ الحالة</small></span></div>
+          <p>بنعمل أشعة ومقاسات، وبتعرف نوع التقويم (معدني أو شفاف) والمدة قبل ما تبدأ. المتابعة كل ٤ – ٦ أسابيع.</p>
+          <div class="meta"><span>٩ – ١٨ شهر</span><span>بيبدأ بأشعة ومقاسات</span></div>
+          <button class="btn btn-line btn-sm" data-svc="تقويم">احجز الخدمة دي</button>
+        </article>
+
+        <article class="card svc">
+          <div class="svc-top"><h3>تبييض</h3><span class="price">من ٢٥٠٠ ج <small>/ الجلسة</small></span></div>
+          <p>بننضّف الأول وبعدها بنبيّض، والنتيجة بتقعد من سنة لسنتين على حسب القهوة والشاي والتدخين.</p>
+          <div class="meta"><span>٦٠ دقيقة</span><span>يومين بدون قهوة وشاي</span></div>
+          <button class="btn btn-line btn-sm" data-svc="تبييض">احجز الخدمة دي</button>
+        </article>
+
+        <article class="card svc">
+          <div class="svc-top"><h3>زراعة</h3><span class="price">من ٤٥٠٠ ج <small>/ الغرسة</small></span></div>
+          <p>الغرسة بتحل مكان جذر الضرس اللي اتخلع. الجلسة بتخدير موضعي، والتركيبة بتركب بعد ما العظم يلتحم بالغرسة.</p>
+          <div class="meta"><span>٤٥ – ٦٠ دقيقة للجلسة</span><span>ضمان ١٠ سنين على الغرسة</span></div>
+          <button class="btn btn-line btn-sm" data-svc="زراعة">احجز الخدمة دي</button>
+        </article>
+      </div>
+
+      <p class="note">الأسعار بالجنيه المصري، وبتتأكد في العيادة بعد الفحص. السعر اللي بنكتبه في الخطة هو اللي بتدفعه.</p>
+    </div>
+  </section>
+
+  <section id="doctor" style="background:var(--card);border-block:1px solid var(--line)">
+    <div class="wrap doctor">
+      <div class="section-head">
+        <div class="eyebrow">الدكتور</div>
+        <h2>اللي هيكشف عليك ويعمل الشغل.</h2>
+      </div>
+      <div class="card">
+        <div class="doc-card">
+          <span class="mono" aria-hidden="true">م</span>
+          <div>
+            <h3>د. مروان الشاذلي</h3>
+            <div class="role">استشاري زراعة وتركيب الأسنان</div>
+          </div>
+        </div>
+        <ul class="doc-list" style="margin-top:16px">
+          <li>بكالوريوس طب وجراحة الفم والأسنان، جامعة الإسكندرية، دفعة ٢٠١٢.</li>
+          <li>ماجستير في التركيبات الثابتة والزراعة.</li>
+          <li>في العيادة من ٢٠٢١، وبيراجع كل خطة علاج بنفسه.</li>
+          <li>بيشرح الحالة بالصور، وبيقولك بصراحة لو مش محتاج تدخل.</li>
+        </ul>
+        <a class="btn btn-line btn-sm" style="margin-top:16px" href="#book">احجز مع د. مروان</a>
+      </div>
+      <figure style="margin:0;border-radius:var(--r);overflow:hidden;box-shadow:var(--shadow)">
+        <img src="img/reception.webp" width="900" height="750" alt="غرفة كشف في العيادة بنوافذ كبيرة" loading="lazy">
+      </figure>
+    </div>
+  </section>
+
+  <section id="visit" class="tight">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">المواعيد والعنوان</div>
+        <h2>امتى تلاقينا، وفين.</h2>
+      </div>
+      <div class="two">
+        <div class="card">
+          <table class="hours">
+            <tr><th>السبت – الخميس</th><td>١٠:٠٠ ص – ٩:٠٠ م</td></tr>
+            <tr><th>الجمعة</th><td>٢:٠٠ م – ٨:٠٠ م</td></tr>
+          </table>
+          <p class="note">آخر معاد بنستقبله قبل القفل بنص ساعة.</p>
+        </div>
+        <div class="card">
+          <p class="addr">
+            <b>العنوان</b>
+            ٢٧ شارع سعيد الجمل، محطة الرمل، الإسكندرية. الدور التاني، جنب صيدلية العزبي، وعلى بعد ٣ دقايق مشي من محطة الترام.
+          </p>
+          <div class="link-row">
+            <a class="btn btn-line btn-sm" href="https://www.google.com/maps/search/?api=1&amp;query=Said+El+Gamal+Street+Raml+Alexandria" target="_blank" rel="noopener">افتح على الخريطة</a>
+            <a class="btn btn-line btn-sm" href="https://wa.me/201002748361" target="_blank" rel="noopener">كلمنا على واتساب</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="book" class="tight">
+    <div class="wrap">
+      <div class="book">
+        <div class="eyebrow" style="color:#8fc9bb">حجز معاد</div>
+        <h2>سيب اسمك ورقمك، وهنكلمك لتأكيد المعاد.</h2>
+        <p class="lead">اختار الخدمة واليوم، والرسالة بتوصلنا على واتساب. الحجز مش نهائي غير لما نكلمك.</p>
+
+        <form id="bookForm" novalidate>
+          <div class="field">
+            <label for="fName">الاسم</label>
+            <input id="fName" name="name" type="text" placeholder="اسمك" autocomplete="name" required>
+          </div>
+          <div class="field">
+            <label for="fPhone">رقم الموبايل</label>
+            <input id="fPhone" name="phone" type="tel" inputmode="tel" placeholder="01xxxxxxxxx" autocomplete="tel" required>
+          </div>
+          <div class="row2">
+            <div class="field">
+              <label for="fSvc">الخدمة</label>
+              <select id="fSvc" name="service">
+                <option>فحص وتنظيف</option>
+                <option>حشو أو علاج جذور</option>
+                <option>تركيبات</option>
+                <option>تقويم</option>
+                <option>تبييض</option>
+                <option>زراعة</option>
+                <option>مش متأكد، محتاج فحص</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="fDay">اليوم المفضل</label>
+              <select id="fDay" name="day">
+                <option>النهاردة</option>
+                <option>بكرة</option>
+                <option>خلال الأسبوع</option>
+                <option>أي يوم يناسبكم</option>
+              </select>
+            </div>
+          </div>
+          <div class="field">
+            <label for="fTime">الوقت المفضل</label>
+            <select id="fTime" name="time">
+              <option>الصبح: ١٠ ص – ١ م</option>
+              <option>بعد الضهر: ١ م – ٥ م</option>
+              <option>بالليل: ٥ م – ٩ م</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="fNote">ملاحظات (اختياري)</label>
+            <textarea id="fNote" name="note" placeholder="مثال: عندي وجع في الضرس الشمال، أو محتاج معاد بعد الضهر"></textarea>
+          </div>
+          <p class="err" id="err" role="alert"></p>
+          <button class="send" type="submit">ابعت الحجز على واتساب</button>
+          <p class="fine">الحجز مش نهائي غير لما نكلمك على نفس الرقم. لو محتاج تأجل، كلمنا على <span class="ph" dir="ltr">0100 274 8361</span>.</p>
+          <div class="after" id="after">فتحنا واتساب في تاب جديد. ابعت الرسالة اللي اتكتبت، وهنرد عليك لتأكيد المعاد.</div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <section class="tight">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">أسئلة بتتكرر</div>
+        <h2>أربع أسئلة بنسمعها كل يوم.</h2>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>الفحص الأول بياخد وقت قد إيه؟</summary>
+          <p>٤٥ دقيقة تقريبًا: أشعة، فحص للأسنان واللثة، وتنظيف لو محتاج. آخر الزيارة بتطلع بخطة مكتوبة بالسعر.</p>
+        </details>
+        <details>
+          <summary>الزراعة بتوجع؟</summary>
+          <p>الجلسة بتخدير موضعي ومفيش وجع فيها. بعد الجلسة ممكن تحس بانزعاج بسيط يوم أو يومين، وبنكتب مسكن معاك.</p>
+        </details>
+        <details>
+          <summary>التبييض بيضر المينا؟</summary>
+          <p>التبييض اللي بيتعمل في العيادة بمتابعة مش بيضر المينا. الضرر بيحصل من الخلطات والمعاجين القوية اللي بتتعمل في البيت.</p>
+        </details>
+        <details>
+          <summary>السعر اللي مكتوب هو النهائي؟</summary>
+          <p>لأ، اللي مكتوب هو بداية السعر. الرقم النهائي بيتحدد بعد الفحص والأشعة، وبنكتبه في الخطة قبل ما نبدأ، ومفيش إضافة من غير موافقتك.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="brandline"><span class="mark" style="width:30px;height:30px;border-radius:9px;font-size:.9rem">ن</span> عيادة نور لطب الأسنان — محطة الرمل، الإسكندرية</div>
+    <p><a href="tel:+201002748361"><span class="ph" dir="ltr">0100 274 8361</span></a> · <a href="https://wa.me/201002748361" target="_blank" rel="noopener">واتساب</a> · <a href="https://www.google.com/maps/search/?api=1&amp;query=Said+El+Gamal+Street+Raml+Alexandria" target="_blank" rel="noopener">الخريطة</a></p>
+    <p style="margin-top:10px">© ٢٠٢٦ عيادة نور. الأسعار والمواعيد استرشادية وبتتأكد في العيادة.</p>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var $=function(s,r){return (r||document).querySelector(s);};
+
+  /* حالة العيادة دلوقتي */
+  var chip=$('#statusChip');
+  function isOpen(){
+    var d=new Date(), day=d.getDay(), h=d.getHours()+d.getMinutes()/60;
+    if(day===5){ return h>=14 && h<20; }   /* الجمعة */
+    return h>=10 && h<21;                   /* السبت – الخميس */
+  }
+  function paint(){
+    var open=isOpen();
+    chip.className='chip '+(open?'open':'closed');
+    chip.innerHTML='<i class="dot"></i><span>'+(open?'العيادة فاتحة دلوقتي':'مقفولة دلوقتي — بنفتح ١٠ الصبح')+'</span>';
+  }
+  paint();
+  setInterval(paint,60000);
+
+  /* زرار "احجز الخدمة دي" يختار الخدمة في الفورم */
+  var svc=$('#fSvc'), form=$('#bookForm');
+  document.querySelectorAll('[data-svc]').forEach(function(b){
+    b.addEventListener('click',function(){
+      var v=b.getAttribute('data-svc');
+      for(var i=0;i<svc.options.length;i++){ if(svc.options[i].value===v){ svc.selectedIndex=i; break; } }
+      document.getElementById('book').scrollIntoView({behavior:'smooth',block:'start'});
+      setTimeout(function(){ $('#fName').focus({preventScroll:true}); },500);
+    });
+  });
+
+  /* إرسال الحجز على واتساب */
+  var err=$('#err'), after=$('#after');
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    var name=$('#fName').value.trim();
+    var phone=$('#fPhone').value.replace(/[^\d+]/g,'');
+    err.textContent='';
+    if(name.length<2){ err.textContent='اكتب اسمك الأول.'; $('#fName').focus(); return; }
+    if(phone.replace(/\D/g,'').length<8){ err.textContent='اكتب رقم موبايل صح، ١١ رقم.'; $('#fPhone').focus(); return; }
+
+    var lines=[
+      'حجز معاد — عيادة نور',
+      'الاسم: '+name,
+      'الموبايل: '+phone,
+      'الخدمة: '+$('#fSvc').value,
+      'اليوم: '+$('#fDay').value,
+      'الوقت: '+$('#fTime').value
+    ];
+    var note=$('#fNote').value.trim();
+    if(note) lines.push('ملاحظات: '+note);
+
+    window.open('https://wa.me/201002748361?text='+encodeURIComponent(lines.join('\n')),'_blank','noopener');
+    after.classList.add('on');
+  });
+})();
+</script>
+</body>
+</html>
