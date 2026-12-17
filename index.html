@@ -49,12 +49,12 @@ h2{font-size:1.65rem;font-weight:700}
 /* header */
 .bar{position:sticky;top:0;z-index:30;background:rgba(248,245,239,.88);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
 .bar-in{display:flex;align-items:center;gap:14px;height:64px}
-.brand{display:flex;align-items:center;gap:10px;text-decoration:none;margin-inline-end:auto}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;margin-inline-end:auto;min-height:44px}
 .mark{width:38px;height:38px;border-radius:12px;background:var(--ink);color:#fffdf9;display:grid;place-items:center;font-weight:700;font-size:1.1rem}
 .brand b{display:block;font-size:1.05rem;line-height:1.2;color:var(--ink)}
 .brand .tag{display:block;font-size:.72rem;color:#4d5b57;line-height:1.3}
 .bar nav{display:none;gap:22px;font-size:.95rem}
-.bar nav a{text-decoration:none;color:var(--ink-2)}
+.bar nav a{text-decoration:none;color:var(--ink-2);display:inline-flex;align-items:center;min-height:44px}
 .bar nav a:hover{color:var(--teal)}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:13px 20px;border-radius:14px;font-family:inherit;font-size:1rem;font-weight:600;text-decoration:none;border:1px solid transparent;cursor:pointer;transition:transform .15s ease, background .15s ease}
 .btn:active{transform:scale(.985)}
@@ -462,13 +462,14 @@ footer p a{display:inline-flex;align-items:center;min-height:44px;padding:0 6px;
 
   /* إرسال الحجز على واتساب */
   var err=$('#err'), after=$('#after');
+  function phoneOK(v){ var d=v.replace(/\D/g,''); if(d.indexOf('0020')===0)d=d.slice(4); else if(d.indexOf('20')===0&&d.length>11)d=d.slice(2); if(d.length===10&&d.charAt(0)==='1')d='0'+d; return /^01[0-9]{9}$/.test(d); }
   form.addEventListener('submit',function(e){
     e.preventDefault();
     var name=$('#fName').value.trim();
     var phone=$('#fPhone').value.replace(/[^\d+]/g,'');
     err.textContent='';
     if(name.length<2){ err.textContent='اكتب اسمك الأول.'; $('#fName').focus(); return; }
-    if(phone.replace(/\D/g,'').length<8){ err.textContent='اكتب رقم موبايل صح، ١١ رقم.'; $('#fPhone').focus(); return; }
+    if(!phoneOK(phone)){ err.textContent='اكتب رقم موبايل مصري صح: ١١ رقم بيبدأ ب٠١.'; $('#fPhone').focus(); return; }
 
     var lines=[
       'حجز معاد — عيادة نور',
