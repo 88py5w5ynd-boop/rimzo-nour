@@ -103,10 +103,18 @@ window.SITE_CFG = {
         if (it.img) { iEl.removeAttribute('srcset'); iEl.setAttribute('src', it.img); }
         if (it.alt) iEl.setAttribute('alt', it.alt);
       }
-      ['num', 'year', 'note'].forEach(function (f) {
+      ['num', 'year'].forEach(function (f) {
         var e3 = q(f);
         if (e3 && it[f] != null && it[f] !== '') e3.textContent = it[f];
       });
+      /* note: النص ممكن ييجي فيه وسوم <span> (شرائح المدة/التكرار) — بنرسمها كـHTML،
+         والنص العادي اللي مفيهوش وسوم بيفضل textContent */
+      var ntEl = q('note');
+      if (ntEl && it.note != null && it.note !== '') {
+        var nv = String(it.note);
+        if (/<[a-z][\s\S]*>/i.test(nv)) ntEl.innerHTML = nv;
+        else ntEl.textContent = nv;
+      }
       var sEl = q('sizes');
       if (sEl && Array.isArray(it.sizes) && it.sizes.length) {
         sEl.innerHTML = it.sizes.map(function (s) {
