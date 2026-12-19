@@ -265,19 +265,8 @@ h2{font-size:clamp(26px,4.6vw,56px) !important; line-height:1.08 !important; fon
 @media (max-width:560px){.facts{grid-template-columns:1fr; gap:10px} .facts > div{display:flex; align-items:baseline; gap:10px} .facts b{font-size:20px}}
 
 </style>
-<style id="n3d">
-/* ===== v3 — طبقة 3D في الهيرو (مشهد نور) ===== */
-.hero-figure{background:#F6F1E9}
-.hero-figure img{position:relative; z-index:0}
-#hero3d{position:absolute; inset:0; width:100%; height:100%; display:block; z-index:1; opacity:0; transition:opacity .7s ease}
-body.has-3d #hero3d{opacity:1}
-body.has-3d .hero-figure img{opacity:0; animation:none}
-body.no-3d #hero3d{display:none}
-.hero-figure::after{z-index:2}
-.hero-figure figcaption{z-index:3}
-</style>
 </head>
-<body data-scene="nour">
+<body>
 
 <header class="bar">
   <div class="wrap bar-in">
@@ -315,8 +304,7 @@ body.no-3d #hero3d{display:none}
 
     <figure class="hero-figure">
       <img src="img/room-900.webp" srcset="img/room-600.webp 600w, img/room-900.webp 900w" sizes="(min-width:700px) 660px, 100vw" width="900" height="750" alt="غرفة العلاج في عيادة نور: كرسي الأسنان والأجهزة" fetchpriority="high" data-img="i1">
-      <canvas id="hero3d" aria-hidden="true"></canvas>
-      <figcaption data-t="t.top.5">مرآة فحص — من أدوات العيادة</figcaption>
+      <figcaption data-t="t.top.5">غرفة العلاج في العيادة — محطة الرمل</figcaption>
     </figure>
 
     <div class="facts">
@@ -596,6 +584,5 @@ body.no-3d #hero3d{display:none}
 </script>
 <script src="data.js?v=3"></script>
 <script src="site.js?v=3"></script>
-<script type="module" src="hero3d.js?v=2"></script>
 </body>
 </html>
