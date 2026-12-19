@@ -487,7 +487,7 @@ footer,footer p,footer a{font-size:15px!important}
 
   /* إرسال الحجز على واتساب */
   var err=$('#err'), after=$('#after');
-  function phoneOK(v){ var d=v.replace(/\D/g,''); if(d.indexOf('0020')===0)d=d.slice(4); else if(d.indexOf('20')===0&&d.length data-t="t.top.13">11)d=d.slice(2); if(d.length===10&&d.charAt(0)==='1')d='0'+d; return /^01[0-9]{9}$/.test(d); }
+  function phoneOK(v){ var d=v.replace(/\D/g,''); if(d.indexOf('0020')===0)d=d.slice(4); else if(d.indexOf('20')===0&&d.length>11)d=d.slice(2); if(d.length===10&&d.charAt(0)==='1')d='0'+d; return /^01[0-9]{9}$/.test(d); }
   form.addEventListener('submit',function(e){
     e.preventDefault();
     var name=$('#fName').value.trim();
