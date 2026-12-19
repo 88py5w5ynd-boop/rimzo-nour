@@ -110,6 +110,10 @@ section.tight{padding-top:34px}
 .doc-list{display:grid;gap:10px;margin:0;padding:0;list-style:none}
 .doc-list li{position:relative;padding-inline-start:22px;color:#41514d;font-size:1rem}
 .doc-list li::before{content:"";position:absolute;inset-inline-start:0;top:11px;width:8px;height:8px;border-radius:50%;background:var(--teal);opacity:.55}
+.doc-figure{margin:18px 0 0;border-radius:20px;overflow:hidden;position:relative;background:#ddd}
+.doc-figure img{width:100%;height:auto;max-height:clamp(220px,30vw,400px);aspect-ratio:6/5;object-fit:cover;display:block}
+.doc-figure::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,17,14,0) 45%,rgba(20,17,14,.6) 100%);pointer-events:none}
+.doc-figure figcaption{position:absolute;inset-inline-start:16px;bottom:12px;z-index:2;color:#F6F1E9;font-size:12px;margin:0}
 
 /* hours + address */
 .two{display:grid;gap:14px;margin-top:24px}
@@ -392,10 +396,11 @@ h2{font-size:clamp(26px,4.6vw,56px) !important; line-height:1.08 !important; fon
           <li data-t="t.doctor.9">بيشرح الحالة بالصور، وبيقولك بصراحة لو مش محتاج تدخل.</li>
         </ul>
         <a class="btn btn-line btn-sm" style="margin-top:16px" href="#book" data-t="t.doctor.10">احجز مع د. مروان</a>
+        <figure class="doc-figure">
+          <img src="img/reception-900.webp" srcset="img/reception-600.webp 600w, img/reception-900.webp 900w" sizes="(min-width:700px) 660px, 100vw" width="900" height="750" alt="غرفة كشف في العيادة بنوافذ كبيرة" loading="lazy" fetchpriority="low" decoding="async" data-img="i2">
+          <figcaption data-t="t.doctor.11">غرفة الكشف في العيادة — محطة الرمل</figcaption>
+        </figure>
       </div>
-      <figure style="margin:0;border-radius:var(--r);overflow:hidden;box-shadow:var(--shadow)">
-        <img src="img/reception-900.webp" srcset="img/reception-600.webp 600w, img/reception-900.webp 900w" sizes="(min-width:700px) 660px, 100vw" width="900" height="750" alt="غرفة كشف في العيادة بنوافذ كبيرة" loading="lazy" fetchpriority="low" decoding="async" data-img="i2">
-      </figure>
     </div>
   </section>
 
